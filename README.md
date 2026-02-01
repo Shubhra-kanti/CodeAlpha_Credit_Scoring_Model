@@ -61,6 +61,21 @@ The dataset contains realistic socio-economic and financial attributes commonly 
 > These attributes simulate real-world factors such as **income stability, financial responsibility, and repayment capacity**, making the dataset highly suitable for credit scoring applications.
 
 ---
+## 📂 Project File Structure
+
+```text
+CodeAlpha_Credit_Scoring_Model/
+│
+├── data/
+│   └── credit_data.csv          # Dataset used for training and testing
+│
+├── model/
+│   └── credit_model.pkl         # Saved trained model (if generated)
+│
+├── requirements.txt             # Required Python libraries
+├── README.md                    # Project documentation
+└── main.py                      # Script to train/test the model (if applicable)
+```
 
 ## 🛠️ Technologies Used
 
